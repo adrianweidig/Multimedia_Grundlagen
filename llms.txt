@@ -1,0 +1,20 @@
+# Multimedia-Grundlagen mit Vue.js
+
+> Vier Übungen mit Vue.js und Vite. Buchstabenhäufigkeit und Huffman-Codierung, quadratische Gleichungen, Maxit und eine Aufgabenliste.
+
+Four German Vue exercises covering character frequencies and Huffman coding, quadratic roots, Maxit and a to-do list.
+
+Die Projektpflege ruht seit dem 07.07.2024.
+
+## Einstieg
+
+- [Projektübersicht](https://raw.githubusercontent.com/adrianweidig/Multimedia_Grundlagen/master/README.md)
+- [Histogramm und Huffman-Code](https://raw.githubusercontent.com/adrianweidig/Multimedia_Grundlagen/master/src/views/aufgabe1.vue)
+- [Polynomnullstellen](https://raw.githubusercontent.com/adrianweidig/Multimedia_Grundlagen/master/src/views/aufgabe2.vue)
+- [Maxit](https://raw.githubusercontent.com/adrianweidig/Multimedia_Grundlagen/master/src/views/aufgabe3.vue)
+- [Aufgabenliste](https://raw.githubusercontent.com/adrianweidig/Multimedia_Grundlagen/master/src/views/aufgabe4.vue)
+- [Projektbefehle](https://raw.githubusercontent.com/adrianweidig/Multimedia_Grundlagen/master/package.json)
+
+## Projekthinweise
+
+- [Lizenz](https://raw.githubusercontent.com/adrianweidig/Multimedia_Grundlagen/master/LICENSE)
